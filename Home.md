@@ -1,7 +1,7 @@
-# Creating a professional website
-Regretting not starting this early on! But now is better than never, will add more details in the coming days to make this  a good website.
+# Creating a professional self website
 
 ## VERSION 1
+Regretting not starting this early on! But now is better than never, will add more details in the coming days to make this  a good website.
 
 ### UI
 * Using bootstrap template to create vertical flow.
